@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 520" role="img" aria-labelledby="title desc">
+  <title id="title">Engineering resume visual</title>
+  <desc id="desc">A stylized chip, battery, and mechanical ring representing semiconductor, battery, and mechanical engineering work.</desc>
+  <rect width="520" height="520" rx="38" fill="#ffffff"/>
+  <circle cx="260" cy="260" r="204" fill="#e8f4f3"/>
+  <circle cx="260" cy="260" r="156" fill="#f4ede7"/>
+  <g fill="none" stroke="#146c70" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M168 206h184v128H168z"/>
+    <path d="M208 206v-46M260 206v-46M312 206v-46"/>
+    <path d="M208 380v-46M260 380v-46M312 380v-46"/>
+    <path d="M168 244h-46M168 296h-46M398 244h-46M398 296h-46"/>
+  </g>
+  <g fill="#ffffff" stroke="#18212f" stroke-width="12" stroke-linejoin="round">
+    <rect x="216" y="236" width="88" height="68" rx="12"/>
+    <path d="M348 154h64v42h18v128h-82z"/>
+  </g>
+  <path d="M372 226h34M372 262h34" stroke="#b7642a" stroke-width="12" stroke-linecap="round"/>
+  <g fill="none" stroke="#18212f" stroke-width="12" stroke-linecap="round">
+    <path d="M137 374c30 29 72 47 123 47 48 0 91-18 122-47"/>
+    <path d="M116 348l21 26-28 17"/>
+    <path d="M404 348l-22 26 29 17"/>
+  </g>
+  <circle cx="260" cy="270" r="16" fill="#b7642a"/>
+</svg>
